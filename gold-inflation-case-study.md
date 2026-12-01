@@ -1,6 +1,6 @@
 # Case Study: Evaluating Spot Gold as a Short-Term Inflation Hedge (2021–2026)
 
-**Author:** Kuntheaduongchet Kea  
+**Author:** Kuntheaduongchett Keo  
 **Focus Areas:** Financial Market Analysis, Macroeconomic Research, Quantitative Data Modeling  
 **Tools Used:** Microsoft Excel (Pivot Tables, Statistical Functions), Academic Literature Synthesis  
 
